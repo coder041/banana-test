@@ -1,0 +1,27 @@
+.wizard-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.wizard-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--spacing-xl);
+}
+
+.wizard-step-wrapper {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .wizard-content {
+    padding: var(--spacing-md);
+  }
+}

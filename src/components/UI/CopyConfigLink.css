@@ -1,0 +1,14 @@
+.copy-config-link {
+  display: inline-flex;
+}
+
+.copy-button {
+  gap: var(--spacing-xs);
+  font-size: var(--font-size-sm);
+}
+
+.copy-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+

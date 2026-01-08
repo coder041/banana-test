@@ -1,0 +1,129 @@
+.configuration-step {
+  width: 100%;
+  padding: var(--spacing-2xl) 0;
+}
+
+.configuration-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.config-section {
+  text-align: left;
+}
+
+.config-section-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.config-section-description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-lg);
+  line-height: var(--line-height-relaxed);
+}
+
+.competitor-url-row {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  align-items: flex-start;
+}
+
+.competitor-url-row .input-wrapper {
+  flex: 1;
+}
+
+.remove-button {
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  background: var(--color-background-subtle);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+  white-space: nowrap;
+  margin-top: var(--spacing-sm);
+}
+
+.remove-button:hover {
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.add-button {
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+  background: none;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+
+.add-button:hover {
+  border-color: var(--color-primary);
+  background: rgba(0, 122, 255, 0.05);
+}
+
+[data-theme='dark'] .add-button:hover {
+  background: rgba(10, 132, 255, 0.15);
+}
+
+.batch-size-selector {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.batch-size-option {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  background: var(--color-background-subtle);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+  cursor: pointer;
+  min-width: 60px;
+}
+
+.batch-size-option:hover {
+  border-color: var(--color-primary);
+  background: var(--color-background);
+}
+
+.batch-size-option.selected {
+  background: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+}
+
+.configuration-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .competitor-url-row {
+    flex-direction: column;
+  }
+  
+  .remove-button {
+    margin-top: 0;
+    width: 100%;
+  }
+  
+  .configuration-actions {
+    width: 100%;
+  }
+}
+

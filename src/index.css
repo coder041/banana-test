@@ -1,0 +1,4 @@
+/* Import global styles */
+@import './styles/globals.css';
+@import './styles/theme.css';
+@import './styles/dark-mode.css';
